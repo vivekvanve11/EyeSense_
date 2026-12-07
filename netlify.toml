@@ -1,7 +1,0 @@
-# The repository currently contains no application code, package manager
-# or framework, so there is nothing to compile. Netlify deploys the
-# repository root as a static site with no build step.
-# When app code is added, set `command` and point `publish` at the build
-# output folder (for example "dist" or "build").
-[build]
-  publish = "."
